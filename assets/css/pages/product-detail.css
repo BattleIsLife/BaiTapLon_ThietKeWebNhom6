@@ -1,0 +1,318 @@
+/* ==== LUXURY PRODUCT DETAIL PAGE (NO BOOTSTRAP) ==== */
+.lx-pdp-wrap {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 28px 32px 72px;
+}
+
+.lx-breadcrumb {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    letter-spacing: 0.04em;
+}
+
+.lx-breadcrumb a:hover {
+    color: var(--text-primary);
+    text-decoration: underline;
+}
+
+.lx-pdp-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 56px;
+    align-items: start;
+}
+
+.lx-pdp-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.lx-pdp-main-img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    background-color: var(--bg-stone);
+    display: block;
+}
+
+.lx-pdp-thumbs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.lx-pdp-thumb {
+    width: 74px;
+    height: 96px;
+    object-fit: cover;
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    opacity: 0.72;
+    transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.lx-pdp-thumb:hover,
+.lx-pdp-thumb.active {
+    opacity: 1;
+    border-color: var(--text-primary);
+}
+
+.lx-pdp-info {
+    position: sticky;
+    top: 96px;
+}
+
+.lx-pdp-brand {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.lx-pdp-title {
+    font-family: var(--font-serif);
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 0 0 16px;
+    color: var(--text-primary);
+}
+
+.lx-pdp-prices {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 28px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-light);
+    font-variant-numeric: tabular-nums;
+}
+
+.lx-pdp-price-new {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--accent-burgundy);
+}
+
+.lx-pdp-price-old {
+    font-size: 15px;
+    color: var(--text-muted);
+    text-decoration: line-through;
+}
+
+.lx-pdp-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 10px;
+}
+
+.lx-pdp-sizes {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.lx-pdp-sizes input {
+    display: none;
+}
+
+.lx-pdp-sizes label {
+    min-width: 48px;
+    height: 42px;
+    padding: 0 14px;
+    border: 1px solid var(--border-light);
+    background-color: var(--bg-white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.lx-pdp-sizes input:checked + label {
+    background-color: var(--bg-dark);
+    border-color: var(--bg-dark);
+    color: #ffffff;
+}
+
+.lx-pdp-qty {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--border-light);
+    background-color: var(--bg-white);
+    margin-bottom: 24px;
+}
+
+.lx-pdp-qty button {
+    width: 38px;
+    height: 40px;
+    border: none;
+    background: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.lx-pdp-qty input {
+    width: 44px;
+    height: 40px;
+    border: none;
+    text-align: center;
+    font-size: 14px;
+    font-family: var(--font-sans);
+    background: transparent;
+}
+
+.lx-pdp-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.lx-btn-outline {
+    width: 100%;
+    padding: 14px 20px;
+    background: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--bg-dark);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.lx-btn-outline:hover {
+    background-color: var(--bg-stone);
+}
+
+.lx-pdp-desc {
+    border-top: 1px solid var(--border-light);
+    padding-top: 24px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+.lx-pdp-desc h4 {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-primary);
+    margin: 0 0 12px;
+}
+
+.lx-pdp-desc ul {
+    padding-left: 18px;
+    margin: 8px 0 0;
+}
+
+/* ==== REVIEWS & SIMILAR ==== */
+.lx-pdp-section {
+    margin-top: 64px;
+    padding-top: 48px;
+    border-top: 1px solid var(--border-light);
+}
+
+.lx-pdp-section-title {
+    font-family: var(--font-serif);
+    font-size: 26px;
+    font-weight: 500;
+    margin: 0 0 24px;
+}
+
+.lx-reviews-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.lx-review-form {
+    background-color: var(--bg-stone);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.lx-review-form label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.lx-review-form input,
+.lx-review-form select,
+.lx-review-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border-light);
+    background: var(--bg-white);
+    font-family: var(--font-sans);
+    font-size: 14px;
+}
+
+.lx-review-card {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.lx-review-head {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+}
+
+.lx-review-stars {
+    color: #d97706;
+    font-size: 14px;
+}
+
+.lx-similar-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+@media screen and (max-width: 992px) {
+    .lx-pdp-grid,
+    .lx-reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .lx-pdp-info {
+        position: static;
+    }
+
+    .lx-similar-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .lx-pdp-wrap {
+        padding: 20px 16px 48px;
+    }
+
+    .lx-pdp-actions {
+        grid-template-columns: 1fr;
+    }
+}

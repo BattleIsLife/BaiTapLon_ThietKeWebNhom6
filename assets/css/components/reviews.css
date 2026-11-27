@@ -1,0 +1,43 @@
+.reviews-section {
+    max-width: var(--container-max);
+    margin: 32px auto;
+}
+
+.review-item {
+    background-color: var(--color-bg);
+    border: 1px solid var(--color-border) !important;
+    border-radius: var(--radius-sm) !important;
+}
+
+.review-item strong {
+    font-size: 15px;
+    color: var(--color-text);
+}
+
+.review-item .text-warning {
+    font-size: 16px;
+    color: #f59e0b !important;
+}
+
+.review-item p {
+    font-size: 14px;
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+#review-form {
+    background-color: var(--color-surface);
+    padding: 20px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+}
+
+#review-form .btn-primary {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+#review-form .btn-primary:hover {
+    background-color: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
+}

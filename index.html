@@ -1,490 +1,1435 @@
 <!DOCTYPE html>
-<html>
+<html lang="vi">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" type="image/png" href="picture/ShopLogo-fotor-20250606164330.png">
-    <title>123CLOTHES - Quần áo cho mọi nhà</title>
-    <link rel="stylesheet" href="style/style_chung.css">
-    <link rel="stylesheet" href="style/style_index.css">
-    <style>
-
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="assets/images/logo/ShopLogo-fotor-20250606164330.png">
+  <title>123CLOTHES — Thời trang ứng dụng tối giản</title>
+  <link rel="stylesheet" href="assets/css/global.css">
+  <link rel="stylesheet" href="assets/css/pages/home.css">
 </head>
 
 <body>
-    <header>
-        <div class="top_header">
-            <div><img src="picture/icon/phone.png" style="width: 19px; 
-                    margin-right: 10px; 
-                    margin-bottom: -5px;">SĐT: <span class="tel">0123.456.789</span></div>
-            <div>
-                <a href="huong-dan-chon-size.html">Cách chọn size</a>
-                <a href="huong-dan-dat-hang.html">Hướng dẫn đặt hàng</a>
+  <div class="lx-scroll-progress" id="lx-scroll-progress"></div>
+  <div class="lx-cursor" id="lx-cursor"></div>
 
-                <a href="gioithieu.html">Giới thiệu</a>
-            </div>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- 1. CINEMATIC HERO WITH KINETIC TYPOGRAPHY -->
+    <section class="lx-hero">
+      <div class="lx-hero-slide active">
+        <img src="assets/images/banners/still-life-spring-wardrobe-switch.jpg" alt="Bộ sưu tập Xuân Hè 2025">
+      </div>
+      <div class="lx-hero-slide">
+        <img src="assets/images/banners/11102950.jpg" alt="Phong cách tối giản 123CLOTHES">
+      </div>
+      <div class="lx-hero-slide">
+        <img src="assets/images/banners/8429893.jpg" alt="Thiết kế thanh lịch mỗi ngày">
+      </div>
+
+      <div class="lx-hero-overlay">
+        <div class="lx-hero-content">
+          <span class="lx-eyebrow">Bộ sưu tập Xuân – Hè 2025</span>
+          <h1 class="lx-hero-title">
+            <span class="lx-line"><span class="lx-line-inner">Vẻ đẹp của sự tối giản</span></span>
+            <span class="lx-line"><span class="lx-line-inner">&amp; đường cắt tinh tế</span></span>
+          </h1>
+          <p class="lx-hero-sub">Chất liệu tự nhiên thoáng nhẹ, phom dáng chuẩn mực cho nhịp sống hiện đại.</p>
+          <div class="lx-hero-actions">
+            <a href="pages/categories/hang-moi-ve.html" class="lx-cta-link lx-magnetic">Khám phá bộ sưu tập &rarr;</a>
+            <a href="#lookbook-split" class="lx-cta-ghost lx-magnetic">Xem Lookbook</a>
+          </div>
         </div>
-    </header>
+      </div>
 
-    <div class="main_header">
-        <div><a href="index.html"><img class="logo" src="picture/ShopLogo.png"></a></div>
-        <nav>
-            <a href="thoi-trang-moi-nhat.html">Hàng mới về</a>
+      <div class="lx-hero-dots" aria-label="Chuyển slide">
+        <button type="button" class="lx-hero-dot active" aria-label="Slide 1"></button>
+        <button type="button" class="lx-hero-dot" aria-label="Slide 2"></button>
+        <button type="button" class="lx-hero-dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
 
-            <a href="bo-suu-tap-list.html">Bộ sưu tập</a>
+    <!-- 2. INFINITE EDITORIAL MARQUEE -->
+    <div class="lx-marquee">
+      <div class="lx-marquee-track">
+        <div class="lx-marquee-group">
+          <span>123CLOTHES Atelier</span><em>Quiet Luxury</em>
+          <span>Miễn phí giao hàng từ 200K</span><em>Spring / Summer '25</em>
+          <span>Chất liệu tự nhiên</span><em>Crafted for Everyday</em>
+          <span>Đổi size trong 15 ngày</span><em>Minimalist Wardrobe</em>
+        </div>
+        <div class="lx-marquee-group" aria-hidden="true">
+          <span>123CLOTHES Atelier</span><em>Quiet Luxury</em>
+          <span>Miễn phí giao hàng từ 200K</span><em>Spring / Summer '25</em>
+          <span>Chất liệu tự nhiên</span><em>Crafted for Everyday</em>
+          <span>Đổi size trong 15 ngày</span><em>Minimalist Wardrobe</em>
+        </div>
+      </div>
+    </div>
 
-            <div class="dropdown_link">
-                <a href="javascript:void(0);">Áo</a>
-                <div class="dropdown_section_clothes_list">
-                    <a href="ao-nam.html">Áo nam</a>
-                    <a href="ao-nu.html">Áo nữ</a>
-                </div>
-            </div>
+    <!-- 3. BRAND PROMISE STRIP -->
+    <section class="lx-promise-strip">
+      <div class="lx-promise-grid">
+        <div class="lx-promise-item">
+          <div class="lx-promise-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </div>
+          <div>
+            <h4>Freeship từ 200.000đ</h4>
+            <p>Giao hàng toàn quốc 2–4 ngày</p>
+          </div>
+        </div>
+        <div class="lx-promise-item">
+          <div class="lx-promise-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+          </div>
+          <div>
+            <h4>Đổi size trong 15 ngày</h4>
+            <p>Hỗ trợ đổi trả linh hoạt tận nơi</p>
+          </div>
+        </div>
+        <div class="lx-promise-item">
+          <div class="lx-promise-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h4>Kiểm tra trước khi trả</h4>
+            <p>Cam kết đúng chất liệu &amp; phom dáng</p>
+          </div>
+        </div>
+        <div class="lx-promise-item">
+          <div class="lx-promise-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <h4>Tư vấn 7:00 – 23:00</h4>
+            <p>Hotline 0123.456.789 hỗ trợ mỗi ngày</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="dropdown_link">
-                <a href="javascript:void(0);">Quần</a>
-                <div class="dropdown_section_clothes_list">
-                    <a href="quan-nam.html">Quần nam</a>
-                    <a href="quan-nu.html">Quần nữ</a>
-                </div>
-            </div>
+    <!-- 4. CURATED CATEGORIES -->
+    <section class="lx-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Danh mục chọn lọc</span>
+          <h2 class="lx-section-title">Khám phá theo phong cách</h2>
+        </div>
+        <a href="pages/categories/bo-suu-tap.html" class="lx-section-link">Xem tất cả bộ sưu tập</a>
+      </div>
 
-            <a href="vay.html">Váy</a>
-            <a href="san-pham-dam-vay.html">Đầm</a>
-            <div class="dropdown_link">
-                <a href="javascript:void(0);">Phụ kiện</a>
-                <div class="dropdown_section_clothes_list">
-                    <a href="giaydep.html">Giày dép</a>
-                    <a href="thatlung.html">Thắt lưng</a>
-                    <a href="vida.html">Ví da</a>
-                    <a href="cavat.html">Cà vạt</a>
-                    <a href="no.html">Nơ</a>
-                    <a href="munon.html">Mũ nón</a>
-                    <a href="tuixach.html">Túi xách</a>
-                </div>
-            </div>
-        </nav>
+      <div class="lx-category-grid">
+        <a href="pages/categories/dam-vay.html" class="lx-cat-card">
+          <img src="assets/images/products/dam-vay/dam2(1).png" alt="Đầm &amp; Váy">
+          <div class="lx-cat-label">
+            <h3>Đầm &amp; Váy</h3>
+            <span>Khám phá ngay</span>
+          </div>
+        </a>
+        <a href="pages/categories/ao-nam.html" class="lx-cat-card">
+          <img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Thời trang Nam">
+          <div class="lx-cat-label">
+            <h3>Thời trang Nam</h3>
+            <span>Lịch lãm &amp; Tối giản</span>
+          </div>
+        </a>
+        <a href="pages/categories/ao-nu.html" class="lx-cat-card">
+          <img src="assets/images/products/ao/aokieunutayphong.jpg" alt="Thời trang Nữ">
+          <div class="lx-cat-label">
+            <h3>Thời trang Nữ</h3>
+            <span>Thanh lịch mỗi ngày</span>
+          </div>
+        </a>
+        <a href="pages/categories/tui-xach.html" class="lx-cat-card">
+          <img src="assets/images/products/phu-kien/tuixach1.webp" alt="Phụ kiện tinh tế">
+          <div class="lx-cat-label">
+            <h3>Phụ kiện</h3>
+            <span>Hoàn thiện trang phục</span>
+          </div>
+        </a>
+      </div>
+    </section>
 
-        <div class="button_class">
-            <button id="search_button" onclick="window.location.href='thoi-trang-moi-nhat.html'">
-                <img src="picture/icon/search-icon.png" style="width: 25px;">
+    <!-- 5. INTERACTIVE TABBED SHOWCASE (NỔI BẬT / NỮ / NAM / PHỤ KIỆN) -->
+    <section class="lx-section lx-reveal" style="padding-top:0;">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Curated Selection</span>
+          <h2 class="lx-section-title">Thiết kế nổi bật</h2>
+        </div>
+        <div class="lx-tabs" role="tablist">
+          <button type="button" class="lx-tab-btn active" data-tab="tab-hot">Bán chạy</button>
+          <button type="button" class="lx-tab-btn" data-tab="tab-women">Nữ</button>
+          <button type="button" class="lx-tab-btn" data-tab="tab-men">Nam</button>
+          <button type="button" class="lx-tab-btn" data-tab="tab-acc">Phụ kiện</button>
+        </div>
+      </div>
+
+      <!-- Tab 1: Hot -->
+      <div class="lx-tab-panel active" id="tab-hot">
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <span class="lx-badge-sale">-25%</span>
+            <button type="button" class="lx-wishlist-btn" aria-label="Yêu thích">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
             </button>
-            <div class="myCart">
-                <button id="cart_button"><img src="picture/icon/cart-icon.png" style="width: 25px;"></button>
-                <div id="cart_dropdown">
-                    <p>Giỏ hàng của bạn đang trống, nhanh chóng mua hàng nào!!</p>
-                </div>
-            </div>
-
-            <button id="menu_button" class="dropBtn"><img src="picture/icon/menu_icon.png"
-                    style="width: 25px;"></button>
-        </div>
-
-    </div>
-    <!-- Menu dropdown -->
-    <div id="menu_dropdown" class="dropdown_content">
-        <a href="thoi-trang-moi-nhat.html">Hàng mới về</a>
-        <a href="bo-suu-tap-list.html">Bộ sưu tập</a>
-        <a href="ao-nam.html">Áo nam</a>
-        <a href="ao-nu.html">Áo nữ</a>
-        <a href="quan-nam.html">Quần nam</a>
-        <a href="quan-nu.html">Quần nữ</a>
-        <a href="vay.html">Váy</a>
-        <a href="san-pham-dam-vay.html">Đầm</a>
-        <a href="giaydep.html">Giày dép</a>
-        <a href="thatlung.html">Thắt lưng</a>
-        <a href="vida.html">Ví da</a>
-        <a href="cavat.html">Cà vạt</a>
-        <a href="no.html">Nơ</a>
-        <a href="munon.html">Mũ nón</a>
-        <a href="tuixach.html">Túi xách</a>
-    </div>
-
-    <!-- Phần chính của web -->
-    <main>
-        <div class="slideshow-container">
-            <img class="slide active" src="picture/banner/placeholder_banner.jpg" alt="Banner 1">
-            <img class="slide" src="picture/banner/11102950.jpg" alt="Banner 2">
-            <img class="slide" src="picture/banner/8429893.jpg" alt="Banner 3">
-            <img class="slide" src="picture/banner/still-life-spring-wardrobe-switch.jpg" alt="Banner 4">
-            <img class="slide" src="picture/banner/istockphoto-1257563298-1024x1024.jpg" alt="Banner 5">
-        </div>
-
-        <!-- Catalog sản phẩm -->
-        <div class="catalog">
-            <h2>Thời trang hot nhất</h2>
-            <div class="list_product">
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam2(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2">Đầm Tiểu Thư Trễ Vai Xoè Tầng Đính Tag
-                            Nơ</a></p>
-                    <p><span class="price">299.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">400.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam1(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1">Đầm Hoa Vintage Dự Tiệc Đỏ Sang
-                            Trọng</a></p>
-                    <p><span class="price">399.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">599.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img"
-                        src="picture/clothes/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg">
-                    <p><a href="san-pham-quan-chi-tiet/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam">Quần Tây Sidetab Gắn Dây 3 Sọc Form
-                            Slimfit QT065 Màu Đen</a></p>
-                    <p><span class="price">297.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">425.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam3(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay3.html?id=chi-tiet-dam-vay3">Set Váy Nữ Gồm Áo Thun Nơ Cổ + Chân
-                            Váy Xếp Ly Viền Đen</a></p>
-                    <p><span class="price">99.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">199.000 VNĐ</span>
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Hình mẫu các thứ -->
-        <div class="model_picture">
-            <img src="picture/banner/display_placeholder.jpg">
-            <img src="picture/banner/display_placeholder2.jpg">
-            <img src="picture/banner/istockphoto-1257563298-1024x1024.jpg">
-            <img src="picture/banner/display_placeholder.jpg">
-        </div>
-
-        <!-- Catalog sản phẩm -->
-        <div class="catalog">
-            <h2>Thời trang mới nhất</h2>
-            <div class="list_product">
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam2(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2">Đầm Tiểu Thư Trễ Vai Xoè Tầng Đính Tag
-                            Nơ</a></p>
-                    <p><span class="price">299.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">400.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam1(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1">Đầm Hoa Vintage Dự Tiệc Đỏ Sang
-                            Trọng</a></p>
-                    <p><span class="price">399.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">599.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img"
-                        src="picture/clothes/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg">
-                    <p><a href="san-pham-quan-chi-tiet/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam">Quần Tây Sidetab Gắn Dây 3 Sọc Form
-                            Slimfit QT065 Màu Đen</a></p>
-                    <p><span class="price">297.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">425.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam3(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay3.html?id=chi-tiet-dam-vay3">Set Váy Nữ Gồm Áo Thun Nơ Cổ + Chân
-                            Váy Xếp Ly Viền Đen</a></p>
-                    <p><span class="price">99.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">199.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam4(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay4.html?id=chi-tiet-dam-vay4">Váy đi biển trễ vai Đầm bigsize nữ
-                            thời trang mới váy dài váy rộng</a></p>
-                    <p><span class="price">136.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">241.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/clothes/quan/quan-ong-dung-6-cuc-be.jpeg">
-                    <p><a href="san-pham-quan-chi-tiet/quan-ong-dung-6-cuc.html?id=quan-ong-dung-6-cuc">Quần ống đứng 6 cúc</a></p>
-                    <p><span class="price">367.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">525.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/clothes/quan/quan-tay-sidetab-2-ben-form-front.jpg">
-                    <p><a href="san-pham-quan-chi-tiet/quan-tay-sidetab-2-ben-form.html?id=quan-tay-sidetab-2-ben-form">Quần Tây Sidetab 2 Bên Form Regular
-                            QT068 Màu Trắng Kem</a></p>
-                    <p><span class="price">475.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">332.500 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/clothes/quan/quan-dap-li-ao-dai-1.jpg">
-                    <p><a href="san-pham-quan-chi-tiet/quan-dap-li-ao-dai.html?id=quan-dap-li-ao-dai">Quần dập li áo dài</a></p>
-                    <p><span class="price">437.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">625.000 VNĐ</span>
-                    </p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Catalog sản phẩm -->
-        <div class="catalog">
-            <h2>Thời trang bán chạy</h2>
-            <div class="list_product">
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam2(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2">Đầm Tiểu Thư Trễ Vai Xoè Tầng Đính Tag
-                            Nơ</a></p>
-                    <p><span class="price">299.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">400.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam1(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1">Đầm Hoa Vintage Dự Tiệc Đỏ Sang
-                            Trọng</a></p>
-                    <p><span class="price">399.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">599.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img"
-                        src="picture/clothes/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg">
-                    <p><a href="san-pham-quan-chi-tiet/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam">Quần Tây Sidetab Gắn Dây 3 Sọc Form
-                            Slimfit QT065 Màu Đen</a></p>
-                    <p><span class="price">297.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">425.000 VNĐ</span>
-                    </p>
-                </div>
-
-                <!-- Thông tin sản phẩm -->
-                <div class="product_info">
-                    <img class="discount" src="picture/discount/30percent_discount.png">
-                    <img class="product_img" src="picture/dam-vay-picture/dam3(1).png">
-                    <p><a href="san-pham-dam-vay-chi-tiet/chi-tiet-dam-vay3.html?id=chi-tiet-dam-vay3">Set Váy Nữ Gồm Áo Thun Nơ Cổ + Chân
-                            Váy Xếp Ly Viền Đen</a></p>
-                    <p><span class="price">99.000 VNĐ</span>
-                        <span class="orginal_price" style="color: gray;
-                            text-decoration: line-through;
-                            font-size: small;">199.000 VNĐ</span>
-                    </p>
-                </div>
-            </div>
-        </div>
-
-    </main>
-
-    <div class="top_footer">
-        <div class="more_info">
-            <h3><img src="picture/icon/plane_icon_darker.png" style="width: 25px;"> Thanh toán & giao hàng</h3>
-            <p>Miễn phí vận chuyển cho đơn hàng trên 200.000 VNĐ
-                <br>- Giao hàng và thu tiền tận nơi
-                <br>- Chuyển khoản và giao hàng
-                <br>- Mua trực tiếp tại shop
-            </p>
-        </div>
-
-        <div class="more_info">
-            <h3><img src="picture/icon/clock_icon_darker.png" style="width: 25px;"> Giờ mở cửa</h3>
-            <p><b>7:00 - 23:00</b>
-                <br>- Từ thứ Hai đến thứ Sáu
-                <br><b>7:00 - 18:00</b> vào thứ Bảy
-                <br>- Áp dụng cho mọi chi nhánh của 123CLOTHES
-            </p>
-        </div>
-
-        <div class="more_info">
-            <h3><img src="picture/icon/headphone_darker.png" style="width: 25px;"> Đội ngũ hỗ trợ nhiệt tình</h3>
-            <p>Liên hệ ngay nếu bạn có thắc mắc
-                <br>- 0123.456.789
-            </p>
-        </div>
-
-    </div>
-    </div>
-
-    <div class="lower_footer">
-        <div class="row">
-            <p><img class="logo" src="picture/ShopLogoDark.png" style="min-width: 170px;"></p>
-            <ul class="list_footer">
-                <li><a href="gioithieu.html">Giới thiệu</a></li>
-                <li><a href="lienhe.html">Liên hệ</a></li>
-                <li><a href="tuyen-dung.html">Tuyển dụng</a></li>
-                <li><a href="tintuc.html">Tin tức</a></li>
-            </ul>
-            <ul class="list_info">
-                <li><img src="picture/icon/email_icon.png" style="width: 15px; margin-right: 10px;">Email:<a
-                        href="mailto:placeholder@mail.com">placeholder@mail.com</a></li>
-                <li><img src="picture/icon/phone.png" style="width: 15px; margin-right: 10px;">Hotline:<a
-                        href="tel:0123456789">0123.456.789</a></li>
-            </ul>
-            <p>Đăng kí để có cơ hội nhận ưu đãi khủng lên tới 80%
-                <br><input inputmode="email" placeholder="Email của bạn"><button>Đăng kí</button>
-            </p>
-        </div>
-
-        <div class="row">
-            <h3>Hỗ trợ khách hàng</h3>
-            <ul class="list_footer">
-                <li><a href="huong-dan-dat-hang.html">Hướng dẫn đặt hàng</a></li>
-                <li><a href="huong-dan-chon-size.html">Hướng dẫn chọn size</a></li>
-                <li><a href="cauhoithuonggap.html">Câu hỏi thường gặp</a></li>
-                <li><a href="chinh-sach-thanh-toan-giao-hang.html">Chính sách thanh toán - giao hàng</a></li>
-                <li><a href="chinh-sach-doi-hang.html">Chính sách đổi hàng</a></li>
-            </ul>
-        </div>
-
-        <div class="row">
-            <h3>Hệ thống cửa hàng</h3>
-            <iframe
-                src="https://www.google.com/maps/d/u/0/embed?mid=1REXadsuW2pGVsKbCZFbAzC-lQmAXDpo&ehbc=2E312F&noprof=1"
-                width="250" height="300" style="border:0;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
-
-        <div class="row">
-            <h3>Kết nối với chúng tôi</h3>
-            <iframe
-                src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FLienquanMobile&tabs=timeline&width=250&height=250&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
-                width="250" height="250" style="border:none;overflow:hidden" scrolling="no" frameborder="0"
-                allowfullscreen="true"
-                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
-            <div style="display: flex; justify-content: center;">
-                <a href="https://youtu.be/dQw4w9WgXcQ?si=rMVVerkm2dpWlwAl"><img
-                        src="picture/icon/facebook_icon.png"></a>
-                <a href="https://youtu.be/dQw4w9WgXcQ?si=rMVVerkm2dpWlwAl"><img src="picture/icon/youtube_icon.png"></a>
-                <a href="https://youtu.be/dQw4w9WgXcQ?si=rMVVerkm2dpWlwAl"><img
-                        src="picture/icon/instagram_icon.png"></a>
-            </div>
-        </div>
-    </div>
-
-    <div class="floating-menu">
-        <button class="main-btn" id="toggleMenu">
-            <img src="picture/icon/help-desk.png" alt="Main Icon">
-            <span class="ripple-effect"></span>
-        </button>
-
-        <div class="menu-items" id="menuItems">
-            <a href="tel:0123456789" class="menu-icon">
-                <img src="picture/icon/phone.png" alt="Call">
+            <a href="pages/products/dam-vay/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2">
+              <img class="lx-img-primary" src="assets/images/products/dam-vay/dam2(1).png" alt="Đầm Tiểu Thư Trễ Vai Xoè Tầng">
+              <img class="lx-img-secondary" src="assets/images/products/dam-vay/dam2(2).png" alt="Đầm Tiểu Thư góc 2">
             </a>
-            <a href="https://zalo.me" class="menu-icon">
-                <img src="picture/icon/icons8-zalo-96.png" alt="Zalo">
-            </a>
-            <a href="https://m.me/TranTuanDat" class="menu-icon">
-                <img src="picture/icon/messenger.png" alt="Messenger">
-            </a>
-            <button class="menu-icon close-btn" id="closeMenu">
-                <img src="picture/icon/close.png" alt="Close">
+            <div class="lx-quick-add">
+              <div class="lx-quick-add-label">Thêm nhanh vào giỏ</div>
+              <div class="lx-size-matrix">
+                <button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button>
+              </div>
+            </div>
+          </div>
+          <a href="pages/products/dam-vay/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2" class="lx-card-title">Đầm Tiểu Thư Trễ Vai Xoè Tầng Đính Tag Nơ</a>
+          <div class="lx-card-prices"><span class="lx-price-now">299.000 VNĐ</span><span class="lx-price-old">400.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <span class="lx-badge-sale">-33%</span>
+            <button type="button" class="lx-wishlist-btn" aria-label="Yêu thích">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
             </button>
-        </div>
-    </div>
-
-    <div class="back_to_top" id="backToTop">
-        <span class="arrow-up"></span>
-    </div>
-
-    <footer>
-        <div class="main_footer">
-            <div>
-                <p id="copyright">Copyright 2025 - By <b>123CLOTHES</b> Design Team</p>
-                <p id="owner_info">
-                    Chủ quán: Ông Nguyễn Văn A
-                    <br>SĐT cá nhân: 0123456789
-                    <br>Số ĐKKD: 12A3456789 do UBND Phường Phương Liệt - Tp.Hà Nội cấp ngày 18/04/2025
-                </p>
-                <p id="ownership">Nhãn hiệu "123CLOTHES" đã được đăng kí độc quyền tại Cục sở hữu trí tuệ Việt Nam</p>
+            <a href="pages/products/dam-vay/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1">
+              <img class="lx-img-primary" src="assets/images/products/dam-vay/dam1(1).png" alt="Đầm Hoa Vintage Dự Tiệc Đỏ">
+              <img class="lx-img-secondary" src="assets/images/products/dam-vay/dam1(2).png" alt="Đầm Hoa Vintage góc 2">
+            </a>
+            <div class="lx-quick-add">
+              <div class="lx-quick-add-label">Thêm nhanh vào giỏ</div>
+              <div class="lx-size-matrix">
+                <button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button>
+              </div>
             </div>
-            <p><img class="logo" src="picture/ShopLogoDark.png" style="min-width: 170px;"></p>
+          </div>
+          <a href="pages/products/dam-vay/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1" class="lx-card-title">Đầm Hoa Vintage Dự Tiệc Đỏ Sang Trọng</a>
+          <div class="lx-card-prices"><span class="lx-price-now">399.000 VNĐ</span><span class="lx-price-old">599.000 VNĐ</span></div>
+        </article>
 
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <span class="lx-badge-sale">-30%</span>
+            <button type="button" class="lx-wishlist-btn" aria-label="Yêu thích">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <a href="pages/products/quan/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam">
+              <img class="lx-img-primary" src="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg" alt="Quần Tây Sidetab Form Slimfit">
+              <img class="lx-img-secondary" src="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-sau.jpg" alt="Quần Tây Sidetab sau">
+            </a>
+            <div class="lx-quick-add">
+              <div class="lx-quick-add-label">Thêm nhanh vào giỏ</div>
+              <div class="lx-size-matrix">
+                <button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button>
+              </div>
+            </div>
+          </div>
+          <a href="pages/products/quan/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam" class="lx-card-title">Quần Tây Sidetab Form Slimfit QT065 Màu Đen</a>
+          <div class="lx-card-prices"><span class="lx-price-now">297.000 VNĐ</span><span class="lx-price-old">425.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <span class="lx-badge-sale">-40%</span>
+            <button type="button" class="lx-wishlist-btn" aria-label="Yêu thích">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </button>
+            <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2">
+              <img class="lx-img-primary" src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Áo sơ mi tay dài lịch lãm">
+              <img class="lx-img-secondary" src="assets/images/products/ao/ao-so-mi-tay-dai1.jpg" alt="Áo sơ mi tay dài góc 2">
+            </a>
+            <div class="lx-quick-add">
+              <div class="lx-quick-add-label">Thêm nhanh vào giỏ</div>
+              <div class="lx-size-matrix">
+                <button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button>
+              </div>
+            </div>
+          </div>
+          <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2" class="lx-card-title">Áo Sơ Mi Tay Dài Lịch Lãm Cotton Cao Cấp</a>
+          <div class="lx-card-prices"><span class="lx-price-now">299.000 VNĐ</span><span class="lx-price-old">499.000 VNĐ</span></div>
+        </article>
+      </div>
+
+      <!-- Tab 2: Women -->
+      <div class="lx-tab-panel" id="tab-women">
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/ao-nu/chitiet-aonu2.html?id=chitiet-aonu2">
+              <img class="lx-img-primary" src="assets/images/products/ao/aokieunutayphong.jpg" alt="Áo kiểu nữ tay phồng">
+              <img class="lx-img-secondary" src="assets/images/products/ao/aokieunutayphong1.jpg" alt="Áo kiểu nữ tay phồng 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/ao-nu/chitiet-aonu2.html?id=chitiet-aonu2" class="lx-card-title">Áo Kiểu Nữ Tay Phồng Dáng Thanh Lịch</a>
+          <div class="lx-card-prices"><span class="lx-price-now">249.000 VNĐ</span><span class="lx-price-old">380.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/chan-vay/chi-tiet-chan-vay1.html?id=chi-tiet-chan-vay1">
+              <img class="lx-img-primary" src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt="Chân váy xếp ly">
+              <img class="lx-img-secondary" src="assets/images/products/chan-vay/20240919_OPqGeSzFrd.jpeg" alt="Chân váy xếp ly 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/chan-vay/chi-tiet-chan-vay1.html?id=chi-tiet-chan-vay1" class="lx-card-title">Chân Váy Xếp Ly Dáng Dài Công Sở</a>
+          <div class="lx-card-prices"><span class="lx-price-now">279.000 VNĐ</span><span class="lx-price-old">399.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/dam-vay/chi-tiet-dam-vay3.html?id=chi-tiet-dam-vay3">
+              <img class="lx-img-primary" src="assets/images/products/dam-vay/dam3(1).png" alt="Set Váy Nữ Áo Thun Nơ Cổ">
+              <img class="lx-img-secondary" src="assets/images/products/dam-vay/dam3(2).png" alt="Set Váy Nữ 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/dam-vay/chi-tiet-dam-vay3.html?id=chi-tiet-dam-vay3" class="lx-card-title">Set Váy Nữ Áo Thun Nơ Cổ + Chân Váy Xếp Ly</a>
+          <div class="lx-card-prices"><span class="lx-price-now">199.000 VNĐ</span><span class="lx-price-old">299.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/ao-nu/chitiet-aonu1.html?id=chitiet-aonu1">
+              <img class="lx-img-primary" src="assets/images/products/ao/aodetkim.jpg" alt="Áo dệt kim nữ">
+              <img class="lx-img-secondary" src="assets/images/products/ao/aodetkim1.jpg" alt="Áo dệt kim nữ 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/ao-nu/chitiet-aonu1.html?id=chitiet-aonu1" class="lx-card-title">Áo Dệt Kim Nữ Mềm Mại Tối Giản</a>
+          <div class="lx-card-prices"><span class="lx-price-now">220.000 VNĐ</span><span class="lx-price-old">350.000 VNĐ</span></div>
+        </article>
+      </div>
+
+      <!-- Tab 3: Men -->
+      <div class="lx-tab-panel" id="tab-men">
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/ao-nam/chi-tiet-ao-nam1.html?id=aonam1">
+              <img class="lx-img-primary" src="assets/images/products/ao/ao-polo-soc-co-tim.png" alt="Áo polo sọc cổ tim">
+              <img class="lx-img-secondary" src="assets/images/products/ao/ao-polo-soc-co-tim1.jpg" alt="Áo polo sọc cổ tim 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/ao-nam/chi-tiet-ao-nam1.html?id=aonam1" class="lx-card-title">Áo Polo Sọc Cổ Tim Nam Phom Chuẩn</a>
+          <div class="lx-card-prices"><span class="lx-price-now">199.000 VNĐ</span><span class="lx-price-old">399.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/ao-nam/chi-tiet-ao-nam3.html?id=aonam3">
+              <img class="lx-img-primary" src="assets/images/products/ao/ao-so-mi1.jpg" alt="Áo sơ mi tay ngắn">
+              <img class="lx-img-secondary" src="assets/images/products/ao/ao-so-mi2.jpg" alt="Áo sơ mi tay ngắn 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/ao-nam/chi-tiet-ao-nam3.html?id=aonam3" class="lx-card-title">Áo Sơ Mi Tay Ngắn Năng Động</a>
+          <div class="lx-card-prices"><span class="lx-price-now">199.000 VNĐ</span><span class="lx-price-old">399.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/quan/quan-jogger.html?id=quan-jogger">
+              <img class="lx-img-primary" src="assets/images/products/quan/quan-jogger.jpg" alt="Quần Jogger Nam">
+              <img class="lx-img-secondary" src="assets/images/products/quan/quan-jogger1.jpg" alt="Quần Jogger Nam 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/quan/quan-jogger.html?id=quan-jogger" class="lx-card-title">Quần Jogger Nam Thể Thao Tối Giản</a>
+          <div class="lx-card-prices"><span class="lx-price-now">249.000 VNĐ</span><span class="lx-price-old">399.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/ao-nam/chi-tiet-ao-nam4.html?id=aonam4">
+              <img class="lx-img-primary" src="assets/images/products/ao/ao-thun-in-chu-smile.png" alt="Áo thun in chữ">
+              <img class="lx-img-secondary" src="assets/images/products/ao/ao-thun-in-chu-smile2.png" alt="Áo thun in chữ 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/ao-nam/chi-tiet-ao-nam4.html?id=aonam4" class="lx-card-title">Áo Thun In Chữ Cotton 100%</a>
+          <div class="lx-card-prices"><span class="lx-price-now">136.000 VNĐ</span><span class="lx-price-old">241.000 VNĐ</span></div>
+        </article>
+      </div>
+
+      <!-- Tab 4: Accessories -->
+      <div class="lx-tab-panel" id="tab-acc">
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/tui-xach/chi-tiet-sanpham1.html?id=chi-tiet-sanpham1">
+              <img class="lx-img-primary" src="assets/images/products/phu-kien/tuixach1.webp" alt="Túi xách da thanh lịch">
+              <img class="lx-img-secondary" src="assets/images/products/phu-kien/tuixach2.webp" alt="Túi xách da 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/tui-xach/chi-tiet-sanpham1.html?id=chi-tiet-sanpham1" class="lx-card-title">Túi Xách Da Tối Giản Công Sở</a>
+          <div class="lx-card-prices"><span class="lx-price-now">399.000 VNĐ</span><span class="lx-price-old">550.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/vi-da/vi-nam-ong-dia-da-bo.html?id=vi-nam-ong-dia-da-bo">
+              <img class="lx-img-primary" src="assets/images/products/phu-kien/vida1.webp" alt="Ví da bò thủ công">
+              <img class="lx-img-secondary" src="assets/images/products/phu-kien/vida2.webp" alt="Ví da bò 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/vi-da/vi-nam-ong-dia-da-bo.html?id=vi-nam-ong-dia-da-bo" class="lx-card-title">Ví Da Bò Thủ Công Cao Cấp</a>
+          <div class="lx-card-prices"><span class="lx-price-now">250.000 VNĐ</span><span class="lx-price-old">320.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/that-lung/that-lung-nam-da-bo.html?id=that-lung-nam-da-bo">
+              <img class="lx-img-primary" src="assets/images/products/phu-kien/thatlung1.webp" alt="Thắt lưng da bò">
+              <img class="lx-img-secondary" src="assets/images/products/phu-kien/thatlung2.webp" alt="Thắt lưng da bò 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/that-lung/that-lung-nam-da-bo.html?id=that-lung-nam-da-bo" class="lx-card-title">Thắt Lưng Nam Da Bò Nguyên Miếng</a>
+          <div class="lx-card-prices"><span class="lx-price-now">290.000 VNĐ</span><span class="lx-price-old">420.000 VNĐ</span></div>
+        </article>
+
+        <article class="lx-product-card">
+          <div class="lx-card-media">
+            <a href="pages/products/giay-dep/giay-nam-jinbao.html?id=giay-nam-jinbao">
+              <img class="lx-img-primary" src="assets/images/products/phu-kien/vn-11134207-7qukw-lg3f6wq7hhey9e.webp" alt="Giày nam lịch lãm">
+              <img class="lx-img-secondary" src="assets/images/products/phu-kien/vn-11134207-7r98o-lx9s9donflqx35.webp" alt="Giày nam 2">
+            </a>
+            <div class="lx-quick-add"><div class="lx-quick-add-label">Thêm nhanh</div><div class="lx-size-matrix"><button type="button" class="lx-size-btn">S</button><button type="button" class="lx-size-btn">M</button><button type="button" class="lx-size-btn">L</button><button type="button" class="lx-size-btn">XL</button></div></div>
+          </div>
+          <a href="pages/products/giay-dep/giay-nam-jinbao.html?id=giay-nam-jinbao" class="lx-card-title">Giày Nam Jinbao Tối Giản</a>
+          <div class="lx-card-prices"><span class="lx-price-now">450.000 VNĐ</span><span class="lx-price-old">650.000 VNĐ</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. SPLIT-SCROLL STICKY LOOKBOOK WITH INTERACTIVE HOTSPOTS -->
+    <section class="lx-split-lookbook" id="lookbook-split">
+      <div class="lx-split-inner">
+        <div class="lx-split-sticky">
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Interactive Lookbook · 2025</span>
+          <h2>Nghệ thuật phối đồ tối giản — Chạm để xem chi tiết</h2>
+          <p>
+            Cuộn để khám phá từng bộ trang phục được tuyển chọn bởi 123CLOTHES Atelier. Di chuột hoặc chạm vào các điểm sáng trên ảnh để xem nhanh từng sản phẩm.
+          </p>
+          <a href="pages/collections/he-2025.html" class="lx-cta-dark lx-magnetic">Khám phá Lookbook Hè 2025 &rarr;</a>
         </div>
-    </footer>
-    <script src="javascript/dropdown.js"></script>
-    <!-- Loader hiệu ứng 4 chấm quay -->
-    <div id="page-loader" class="loader-wrapper">
-        <div class="loader">
-            <div class="circle"></div>
-            <div class="circle"></div>
-            <div class="circle"></div>
-            <div class="circle"></div>
+
+        <div class="lx-split-frames">
+          <div class="lx-look-frame">
+            <img src="assets/images/banners/display_placeholder.jpg" alt="Look 01 — Evening Silk">
+            <span class="lx-look-caption">Look 01 · Evening Edit</span>
+            <div class="lx-hotspot" style="top:42%;left:48%;" tabindex="0">
+              <div class="lx-hotspot-pop">
+                <h4>Đầm Tiểu Thư Trễ Vai</h4>
+                <span>299.000 VNĐ</span>
+                <a href="pages/products/dam-vay/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2">Xem chi tiết &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lx-look-frame">
+            <img src="assets/images/banners/display_placeholder2.jpg" alt="Look 02 — Tailored Menswear">
+            <span class="lx-look-caption">Look 02 · Tailored Classic</span>
+            <div class="lx-hotspot" style="top:38%;left:54%;" tabindex="0">
+              <div class="lx-hotspot-pop">
+                <h4>Áo Sơ Mi Tay Dài</h4>
+                <span>299.000 VNĐ</span>
+                <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2">Xem chi tiết &rarr;</a>
+              </div>
+            </div>
+            <div class="lx-hotspot" style="top:68%;left:44%;" tabindex="0">
+              <div class="lx-hotspot-pop">
+                <h4>Quần Tây Sidetab QT065</h4>
+                <span>297.000 VNĐ</span>
+                <a href="pages/products/quan/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam">Xem chi tiết &rarr;</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lx-look-frame">
+            <img src="assets/images/banners/istockphoto-1257563298-1024x1024.jpg" alt="Look 03 — Modern Minimalist">
+            <span class="lx-look-caption">Look 03 · Urban Minimal</span>
+            <div class="lx-hotspot" style="top:50%;left:52%;" tabindex="0">
+              <div class="lx-hotspot-pop">
+                <h4>Túi Xách Da Công Sở</h4>
+                <span>399.000 VNĐ</span>
+                <a href="pages/products/tui-xach/chi-tiet-sanpham1.html?id=chi-tiet-sanpham1">Xem chi tiết &rarr;</a>
+              </div>
+            </div>
+          </div>
         </div>
-    </div>
+      </div>
+    </section>
+
+    <!-- 7. CINEMATIC VIDEO CAMPAIGN -->
+    <section class="lx-video-banner lx-reveal">
+      <video autoplay muted loop playsinline>
+        <source src="assets/videos/promo.mp4" type="video/mp4">
+      </video>
+      <div class="lx-video-overlay">
+        <span class="lx-eyebrow">Chiến dịch Thu – Đông &amp; Xuân – Hè</span>
+        <h2>Phong thái tự tin từ những đường cắt chuẩn mực</h2>
+        <p>Bộ sưu tập mới nhất mang đến sự cân bằng hoàn hảo giữa tính ứng dụng hằng ngày và nét thanh lịch vượt thời gian.</p>
+        <a href="pages/categories/hang-moi-ve.html" class="lx-cta-link lx-magnetic">Mua sắm hàng mới &rarr;</a>
+      </div>
+    </section>
+
+    <!-- 8. HORIZONTAL RUNWAY STRIP -->
+    <section class="lx-runway-section lx-reveal">
+      <div class="lx-runway-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Digital Runway</span>
+          <h2 class="lx-section-title">Sàn diễn Bộ sưu tập</h2>
+        </div>
+        <span style="font-size:12px;color:var(--text-muted);">Kéo ngang để xem thêm &rarr;</span>
+      </div>
+
+      <div class="lx-runway-track" id="lx-runway-track">
+        <a href="pages/products/dam-vay/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1" class="lx-runway-card">
+          <img src="assets/images/products/dam-vay/dam1(1).png" alt="Runway Look 01">
+          <div class="lx-runway-info"><span>Look 01</span><h4>Đầm Hoa Vintage</h4></div>
+        </a>
+        <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2" class="lx-runway-card">
+          <img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Runway Look 02">
+          <div class="lx-runway-info"><span>Look 02</span><h4>Sơ Mi Tailored</h4></div>
+        </a>
+        <a href="pages/products/chan-vay/chi-tiet-chan-vay2.html?id=chi-tiet-chan-vay2" class="lx-runway-card">
+          <img src="assets/images/products/chan-vay/chan-vay2.jpeg" alt="Runway Look 03">
+          <div class="lx-runway-info"><span>Look 03</span><h4>Chân Váy Midi</h4></div>
+        </a>
+        <a href="pages/products/ao-nu/chitiet-aonu2.html?id=chitiet-aonu2" class="lx-runway-card">
+          <img src="assets/images/products/ao/aokieunutayphong.jpg" alt="Runway Look 04">
+          <div class="lx-runway-info"><span>Look 04</span><h4>Áo Kiểu Tay Phồng</h4></div>
+        </a>
+        <a href="pages/products/quan/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam" class="lx-runway-card">
+          <img src="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg" alt="Runway Look 05">
+          <div class="lx-runway-info"><span>Look 05</span><h4>Quần Tây Sidetab</h4></div>
+        </a>
+        <a href="pages/products/dam-vay/chi-tiet-dam-vay4.html?id=chi-tiet-dam-vay4" class="lx-runway-card">
+          <img src="assets/images/products/dam-vay/dam4(1).png" alt="Runway Look 06">
+          <div class="lx-runway-info"><span>Look 06</span><h4>Đầm Dự Tiệc</h4></div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 9. ATELIER NUMBERS (ANIMATED COUNT-UP) -->
+    <section class="lx-stats-band lx-reveal">
+      <div class="lx-stats-grid">
+        <div>
+          <div class="lx-stat-num" data-target="65" data-suffix="+">0</div>
+          <div class="lx-stat-label">Thiết kế độc quyền</div>
+        </div>
+        <div>
+          <div class="lx-stat-num" data-target="100" data-suffix="%">0</div>
+          <div class="lx-stat-label">Chất liệu tuyển chọn</div>
+        </div>
+        <div>
+          <div class="lx-stat-num" data-target="15" data-suffix=" Ngày">0</div>
+          <div class="lx-stat-label">Đổi size linh hoạt</div>
+        </div>
+        <div>
+          <div class="lx-stat-num" data-target="12000" data-suffix="+">0</div>
+          <div class="lx-stat-label">Khách hàng tin chọn</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. DUAL EDITORIAL COLLECTION BANNERS -->
+    <section class="lx-section lx-reveal">
+      <div class="lx-dual-grid">
+        <a href="pages/collections/dong-2024.html" class="lx-dual-card">
+          <img src="assets/images/banners/display_placeholder2.jpg" alt="Bộ sưu tập Đông 2024">
+          <div class="lx-dual-overlay">
+            <h3>Bộ Sưu Tập Đông 2024</h3>
+            <span>Khám phá Lookbook</span>
+          </div>
+        </a>
+        <a href="pages/collections/he-2025.html" class="lx-dual-card">
+          <img src="assets/images/banners/istockphoto-1257563298-1024x1024.jpg" alt="Bộ sưu tập Hè 2025">
+          <div class="lx-dual-overlay">
+            <h3>Bộ Sưu Tập Hè 2025</h3>
+            <span>Khám phá Lookbook</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 11. EDITORIAL JOURNAL -->
+    <section class="lx-section lx-reveal" style="padding-top:0;">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Tạp chí phong cách</span>
+          <h2 class="lx-section-title">Cẩm nang &amp; Xu hướng</h2>
+        </div>
+        <a href="pages/news/index.html" class="lx-section-link">Đọc tất cả bài viết</a>
+      </div>
+
+      <div class="lx-journal-grid">
+        <a href="pages/news/xu-huong-thoi-trang-2025.html" class="lx-journal-card">
+          <div class="lx-journal-img">
+            <img src="assets/images/news/trend2025.jpg" alt="Xu hướng thời trang 2025">
+          </div>
+          <div class="lx-journal-meta">Xu hướng · 2025</div>
+          <h3 class="lx-journal-title">Xu hướng thời trang 2025: Sự lên ngôi của Quiet Luxury</h3>
+          <p class="lx-journal-excerpt">Khám phá gam màu trung tính và phom dáng tối giản thống trị làng mốt năm nay.</p>
+        </a>
+
+        <a href="pages/news/goi-y-phoi-do-mua-thu.html" class="lx-journal-card">
+          <div class="lx-journal-img">
+            <img src="assets/images/news/phoi-do-mua-thu.jpg" alt="Gợi ý phối đồ mùa thu">
+          </div>
+          <div class="lx-journal-meta">Phối đồ · Cẩm nang</div>
+          <h3 class="lx-journal-title">Gợi ý phối đồ layer thanh lịch cho tiết trời giao mùa</h3>
+          <p class="lx-journal-excerpt">Bí quyết kết hợp sơ mi, áo dệt kim và quần tây ống đứng chuẩn mực.</p>
+        </a>
+
+        <a href="pages/news/bao-quan-quan-ao.html" class="lx-journal-card">
+          <div class="lx-journal-img">
+            <img src="assets/images/news/bao-quan-quan-ao.jpg" alt="Cách bảo quản quần áo">
+          </div>
+          <div class="lx-journal-meta">Chăm sóc · Chất liệu</div>
+          <h3 class="lx-journal-title">Cách bảo quản trang phục luôn bền đẹp như mới</h3>
+          <p class="lx-journal-excerpt">Hướng dẫn giặt ủi và cất giữ đúng chuẩn cho từng loại vải tự nhiên.</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 12. CRAFTSMANSHIP & MATERIALS -->
+    <section class="lx-craft-section lx-reveal">
+      <div class="lx-craft-inner">
+        <div class="lx-section-head">
+          <div>
+            <span class="lx-eyebrow" style="color:var(--text-muted);">Triết lý chất liệu</span>
+            <h2 class="lx-section-title">Tinh hoa từ từng sợi vải</h2>
+          </div>
+          <a href="pages/info/gioi-thieu.html" class="lx-section-link">Tìm hiểu thêm về Atelier</a>
+        </div>
+
+        <div class="lx-craft-grid">
+          <div class="lx-craft-card">
+            <div class="lx-craft-img">
+              <img src="assets/images/products/phu-kien/gioithieu1.jpg" alt="Vải Cotton tự nhiên">
+            </div>
+            <div class="lx-craft-body">
+              <span>01 · Breathable</span>
+              <h3>Cotton Tự Nhiên</h3>
+              <p>Thấm hút mồ hôi vượt trội, bề mặt mịn mượt và giữ phom chuẩn sau nhiều lần giặt.</p>
+            </div>
+          </div>
+
+          <div class="lx-craft-card">
+            <div class="lx-craft-img">
+              <img src="assets/images/products/phu-kien/gioithieu3.jpg" alt="Kỹ thuật cắt may chuẩn mực">
+            </div>
+            <div class="lx-craft-body">
+              <span>02 · Tailoring</span>
+              <h3>Đường Cắt Chuẩn Mực</h3>
+              <p>Từng đường kim mũi chỉ được hoàn thiện tỉ mỉ để tôn dáng người mặc trong mọi chuyển động.</p>
+            </div>
+          </div>
+
+          <div class="lx-craft-card">
+            <div class="lx-craft-img">
+              <img src="assets/images/banners/still-life-spring-wardrobe-switch.jpg" alt="Bền vững &amp; Tinh giản">
+            </div>
+            <div class="lx-craft-body">
+              <span>03 · Timeless</span>
+              <h3>Tủ Đồ Vượt Thời Gian</h3>
+              <p>Gam màu trung tính dễ phối, giúp bạn kiến tạo hàng chục bộ trang phục từ những món đồ cơ bản.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. ASYMMETRIC BENTO WARDROBE -->
+    <section class="lx-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Wardrobe Edit</span>
+          <h2 class="lx-section-title">Hoàn thiện tủ đồ của bạn</h2>
+        </div>
+        <a href="pages/categories/hang-moi-ve.html" class="lx-section-link">Xem tất cả sản phẩm</a>
+      </div>
+
+      <div class="lx-bento-grid">
+        <a href="pages/categories/dam-vay.html" class="lx-bento-item lx-bento-tall">
+          <img src="assets/images/products/dam-vay/dam1(1).png" alt="Đầm Dự Tiệc Sang Trọng">
+          <div class="lx-bento-label">
+            <h4>Đầm Dự Tiệc &amp; Dạo Phố</h4>
+            <span>Khám phá 9+ thiết kế</span>
+          </div>
+        </a>
+        <a href="pages/categories/quan-nam.html" class="lx-bento-item">
+          <img src="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg" alt="Quần Tây Nam">
+          <div class="lx-bento-label">
+            <h4>Quần Tây Sidetab</h4>
+            <span>Phom Slimfit chuẩn mực</span>
+          </div>
+        </a>
+        <a href="pages/categories/chan-vay.html" class="lx-bento-item">
+          <img src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt="Chân Váy Nữ">
+          <div class="lx-bento-label">
+            <h4>Chân Váy Thanh Lịch</h4>
+            <span>Nữ tính &amp; Hiện đại</span>
+          </div>
+        </a>
+        <a href="pages/categories/ca-vat.html" class="lx-bento-item">
+          <img src="assets/images/products/phu-kien/cavat1.webp" alt="Cà Vạt &amp; Phụ Kiện">
+          <div class="lx-bento-label">
+            <h4>Cà Vạt &amp; Nơ Cổ</h4>
+            <span>Điểm nhấn lịch lãm</span>
+          </div>
+        </a>
+        <a href="pages/categories/tui-xach.html" class="lx-bento-item">
+          <img src="assets/images/products/phu-kien/tuixach2.webp" alt="Túi Xách Da">
+          <div class="lx-bento-label">
+            <h4>Túi Xách Thủ Công</h4>
+            <span>Tinh tế từng chi tiết</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 16. SOCIAL LOOKBOOK GALLERY -->
+    <section class="lx-social-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">@123CLOTHES.OFFICIAL</span>
+          <h2 class="lx-section-title">Khoảnh khắc #123CLOTHES</h2>
+        </div>
+        <a href="pages/categories/bo-suu-tap.html" class="lx-section-link">Khám phá Lookbook</a>
+      </div>
+
+      <div class="lx-social-grid">
+        <a href="pages/products/dam-vay/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2" class="lx-social-card">
+          <img src="assets/images/products/dam-vay/dam2(1).png" alt="Style 1">
+          <div class="lx-social-hover">Xem sản phẩm</div>
+        </a>
+        <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2" class="lx-social-card">
+          <img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Style 2">
+          <div class="lx-social-hover">Xem sản phẩm</div>
+        </a>
+        <a href="pages/products/ao-nu/chitiet-aonu2.html?id=chitiet-aonu2" class="lx-social-card">
+          <img src="assets/images/products/ao/aokieunutayphong.jpg" alt="Style 3">
+          <div class="lx-social-hover">Xem sản phẩm</div>
+        </a>
+        <a href="pages/products/chan-vay/chi-tiet-chan-vay1.html?id=chi-tiet-chan-vay1" class="lx-social-card">
+          <img src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt="Style 4">
+          <div class="lx-social-hover">Xem sản phẩm</div>
+        </a>
+        <a href="pages/products/tui-xach/chi-tiet-sanpham1.html?id=chi-tiet-sanpham1" class="lx-social-card">
+          <img src="assets/images/products/phu-kien/tuixach1.webp" alt="Style 5">
+          <div class="lx-social-hover">Xem sản phẩm</div>
+        </a>
+        <a href="pages/products/vi-da/vi-nam-ong-dia-da-bo.html?id=vi-nam-ong-dia-da-bo" class="lx-social-card">
+          <img src="assets/images/products/phu-kien/vida1.webp" alt="Style 6">
+          <div class="lx-social-hover">Xem sản phẩm</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 17. INTERACTIVE BEFORE/AFTER COMPARISON SLIDER -->
+    <section class="lx-compare-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Interactive Transformation</span>
+          <h2 class="lx-section-title">Kéo để so sánh hai sắc thái</h2>
+        </div>
+        <span style="font-size:12px;color:var(--text-muted);">Kéo thanh trượt qua lại &harr;</span>
+      </div>
+
+      <div class="lx-compare-box" id="lx-compare-box">
+        <img class="lx-compare-img" src="assets/images/banners/11102950.jpg" alt="Phong cách Dạo phố">
+        <div class="lx-compare-overlay" id="lx-compare-overlay">
+          <img src="assets/images/banners/8429893.jpg" alt="Phong cách Công sở">
+        </div>
+        <div class="lx-compare-divider" id="lx-compare-divider">
+          <div class="lx-compare-handle">&harr;</div>
+        </div>
+        <span class="lx-compare-tag left">Daylight Minimal</span>
+        <span class="lx-compare-tag right">Evening Classic</span>
+      </div>
+    </section>
+
+    <!-- 18. 3D PERSPECTIVE TILT MASTERPIECES -->
+    <section class="lx-tilt-section lx-reveal">
+      <div class="lx-tilt-inner">
+        <div class="lx-section-head">
+          <div>
+            <span class="lx-eyebrow" style="color:var(--text-muted);">3D Atelier Showcase</span>
+            <h2 class="lx-section-title">Kiệt tác được săn đón</h2>
+          </div>
+          <a href="pages/categories/dam-vay.html" class="lx-section-link">Xem tất cả</a>
+        </div>
+
+        <div class="lx-tilt-grid">
+          <a href="pages/products/dam-vay/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1" class="lx-tilt-card">
+            <img src="assets/images/products/dam-vay/dam1(1).png" alt="Đầm Hoa Vintage">
+            <div class="lx-tilt-glare"></div>
+            <div class="lx-tilt-caption">
+              <span>Signature Dress</span>
+              <h3>Đầm Hoa Vintage Đỏ</h3>
+            </div>
+          </a>
+
+          <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2" class="lx-tilt-card">
+            <img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Áo Sơ Mi Tay Dài">
+            <div class="lx-tilt-glare"></div>
+            <div class="lx-tilt-caption">
+              <span>Tailored Essential</span>
+              <h3>Sơ Mi Cotton Cao Cấp</h3>
+            </div>
+          </a>
+
+          <a href="pages/products/tui-xach/chi-tiet-sanpham1.html?id=chi-tiet-sanpham1" class="lx-tilt-card">
+            <img src="assets/images/products/phu-kien/tuixach1.webp" alt="Túi Xách Da">
+            <div class="lx-tilt-glare"></div>
+            <div class="lx-tilt-caption">
+              <span>Leather Craft</span>
+              <h3>Túi Xách Công Sở</h3>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 19. DUAL-DIRECTION KINETIC MARQUEE WALL -->
+    <section class="lx-kinetic-wall lx-reveal">
+      <div class="lx-kinetic-row fwd">
+        <span class="lx-kinetic-item">123CLOTHES <i>Atelier</i></span>
+        <span class="lx-kinetic-item">Quiet <i>Luxury</i></span>
+        <span class="lx-kinetic-item">Spring / Summer <i>2025</i></span>
+        <span class="lx-kinetic-item">123CLOTHES <i>Atelier</i></span>
+        <span class="lx-kinetic-item">Quiet <i>Luxury</i></span>
+        <span class="lx-kinetic-item">Spring / Summer <i>2025</i></span>
+      </div>
+      <div class="lx-kinetic-row rev">
+        <span class="lx-kinetic-item"><i>Timeless</i> Silhouettes</span>
+        <span class="lx-kinetic-item"><i>Natural</i> Fabrics</span>
+        <span class="lx-kinetic-item"><i>Crafted</i> in Vietnam</span>
+        <span class="lx-kinetic-item"><i>Timeless</i> Silhouettes</span>
+        <span class="lx-kinetic-item"><i>Natural</i> Fabrics</span>
+        <span class="lx-kinetic-item"><i>Crafted</i> in Vietnam</span>
+      </div>
+    </section>
+
+    <!-- 20. INTERACTIVE MOOD PALETTE SWITCHER -->
+    <section class="lx-mood-section lx-reveal">
+      <div class="lx-mood-stage" id="lx-mood-stage">
+        <div>
+          <span class="lx-eyebrow" style="color:inherit;opacity:0.7;">Interactive Palette</span>
+          <h2 class="lx-section-title" id="lx-mood-title" style="color:inherit;">Ivory Classic — Thanh lịch ban ngày</h2>
+          <p id="lx-mood-desc" style="margin:14px 0 0;opacity:0.82;max-width:440px;">
+            Bảng màu trắng ngà và kem ấm giúp tôn lên làn da và phom dáng tự nhiên trong những buổi gặp gỡ ban ngày.
+          </p>
+          <div class="lx-mood-swatches">
+            <button type="button" class="lx-mood-btn active"
+              data-bg="#ffffff" data-color="#141414"
+              data-img="assets/images/products/dam-vay/dam2(1).png"
+              data-title="Ivory Classic — Thanh lịch ban ngày"
+              data-desc="Bảng màu trắng ngà và kem ấm giúp tôn lên làn da và phom dáng tự nhiên trong những buổi gặp gỡ ban ngày.">
+              <span class="lx-mood-dot" style="background:#faf9f6;"></span> Ivory Classic
+            </button>
+            <button type="button" class="lx-mood-btn"
+              data-bg="#141414" data-color="#ffffff"
+              data-img="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg"
+              data-title="Midnight Noir — Quyền lực tối giản"
+              data-desc="Tông đen than chì sắc sảo mang lại phong thái tự tin, chuẩn mực cho môi trường công sở và tiệc tối.">
+              <span class="lx-mood-dot" style="background:#141414;"></span> Midnight Noir
+            </button>
+            <button type="button" class="lx-mood-btn"
+              data-bg="#efe8dc" data-color="#2c2623"
+              data-img="assets/images/products/ao/ao-so-mi-tay-dai.png"
+              data-title="Warm Sand — Tự nhiên &amp; Nhẹ nhàng"
+              data-desc="Sắc cát ấm kết hợp chất liệu cotton thoáng nhẹ, lý tưởng cho những chuyến dạo phố cuối tuần.">
+              <span class="lx-mood-dot" style="background:#d6c3a5;"></span> Warm Sand
+            </button>
+            <button type="button" class="lx-mood-btn"
+              data-bg="#4a1618" data-color="#ffffff"
+              data-img="assets/images/products/dam-vay/dam1(1).png"
+              data-title="Burgundy Wine — Điểm nhấn dự tiệc"
+              data-desc="Sắc đỏ rượu vang sang trọng tạo sức hút nổi bật và quý phái trong mọi buổi tiệc tối.">
+              <span class="lx-mood-dot" style="background:#9e2a2b;"></span> Burgundy Wine
+            </button>
+          </div>
+          <a href="pages/categories/hang-moi-ve.html" class="lx-section-link" style="color:inherit;border-color:currentColor;">Mua theo tông màu &rarr;</a>
+        </div>
+
+        <div class="lx-mood-preview">
+          <img id="lx-mood-img" src="assets/images/products/dam-vay/dam2(1).png" alt="Mood Look">
+        </div>
+      </div>
+    </section>
+
+    <!-- 21. INTERACTIVE 3D STACKED CARD DECK -->
+    <section class="lx-deck-section lx-reveal">
+      <div class="lx-deck-inner">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Interactive Archive</span>
+          <h2 class="lx-section-title">Lật thẻ Bộ sưu tập</h2>
+          <p style="font-size:15px;color:var(--text-secondary);line-height:1.8;margin:16px 0 28px;max-width:420px;">
+            Nhấp trực tiếp vào từng tấm ảnh hoặc bấm nút bên dưới để lật qua những khoảnh khắc nổi bật nhất của 123CLOTHES Atelier.
+          </p>
+          <button type="button" class="lx-cta-dark lx-magnetic" id="lx-deck-next">Lật thẻ tiếp theo &rarr;</button>
+        </div>
+
+        <div class="lx-deck-stage">
+          <div class="lx-deck-card"><img src="assets/images/products/dam-vay/dam1(1).png" alt="Card 1"><span>01 · Đầm Hoa Vintage</span></div>
+          <div class="lx-deck-card"><img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Card 2"><span>02 · Sơ Mi Tailored</span></div>
+          <div class="lx-deck-card"><img src="assets/images/products/ao/aokieunutayphong.jpg" alt="Card 3"><span>03 · Áo Kiểu Tay Phồng</span></div>
+          <div class="lx-deck-card"><img src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt="Card 4"><span>04 · Chân Váy Xếp Ly</span></div>
+          <div class="lx-deck-card"><img src="assets/images/products/phu-kien/tuixach1.webp" alt="Card 5"><span>05 · Túi Xách Thủ Công</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 22. HOVER-REVEAL FLOATING IMAGE LIST -->
+    <section class="lx-floatlist-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Signature Archive</span>
+          <h2 class="lx-section-title">Những thiết kế biểu tượng</h2>
+        </div>
+        <span style="font-size:12px;color:var(--text-muted);">Di chuột qua từng dòng để xem ảnh</span>
+      </div>
+
+      <a href="pages/products/dam-vay/chi-tiet-dam-vay1.html?id=chi-tiet-dam-vay1" class="lx-float-item" data-img="assets/images/products/dam-vay/dam1(1).png">
+        <div class="lx-float-left"><span class="lx-float-num">01</span><h3 class="lx-float-title">Đầm Hoa Vintage Dự Tiệc</h3></div>
+        <span class="lx-float-cat">Đầm &amp; Váy &rarr;</span>
+      </a>
+      <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2" class="lx-float-item" data-img="assets/images/products/ao/ao-so-mi-tay-dai.png">
+        <div class="lx-float-left"><span class="lx-float-num">02</span><h3 class="lx-float-title">Áo Sơ Mi Cotton Tailored</h3></div>
+        <span class="lx-float-cat">Thời trang Nam &rarr;</span>
+      </a>
+      <a href="pages/products/quan/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam" class="lx-float-item" data-img="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg">
+        <div class="lx-float-left"><span class="lx-float-num">03</span><h3 class="lx-float-title">Quần Tây Sidetab QT065</h3></div>
+        <span class="lx-float-cat">Quần Thiết Kế &rarr;</span>
+      </a>
+      <a href="pages/products/chan-vay/chi-tiet-chan-vay1.html?id=chi-tiet-chan-vay1" class="lx-float-item" data-img="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg">
+        <div class="lx-float-left"><span class="lx-float-num">04</span><h3 class="lx-float-title">Chân Váy Xếp Ly Công Sở</h3></div>
+        <span class="lx-float-cat">Chân Váy &rarr;</span>
+      </a>
+      <a href="pages/products/tui-xach/chi-tiet-sanpham1.html?id=chi-tiet-sanpham1" class="lx-float-item" data-img="assets/images/products/phu-kien/tuixach1.webp">
+        <div class="lx-float-left"><span class="lx-float-num">05</span><h3 class="lx-float-title">Túi Xách Da Thủ Công</h3></div>
+        <span class="lx-float-cat">Phụ Kiện &rarr;</span>
+      </a>
+
+      <div class="lx-floating-preview" id="lx-floating-preview">
+        <img src="assets/images/products/dam-vay/dam1(1).png" alt="Preview">
+      </div>
+    </section>
+
+    <!-- 23. ROTATING STAMP & SCROLL-SCALE BANNER -->
+    <section class="lx-stamp-banner lx-reveal">
+      <svg class="lx-stamp-svg" viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <path id="lxCirclePath" d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0" />
+        </defs>
+        <text fill="currentColor" font-size="9.5" font-weight="600" letter-spacing="2.8">
+          <textPath href="#lxCirclePath">123CLOTHES ATELIER · QUIET LUXURY · EST. 2025 · </textPath>
+        </text>
+      </svg>
+      <h2 class="lx-section-title">Chế tác cho phong cách bền vững</h2>
+      <div class="lx-scroll-zoom-frame">
+        <img id="lx-scroll-zoom-img" src="assets/images/banners/display_placeholder.jpg" alt="123CLOTHES Scroll Zoom">
+      </div>
+    </section>
+
+    <!-- 24. INTERACTIVE FABRIC LOUPE (MAGNIFIER) -->
+    <section class="lx-loupe-section lx-reveal">
+      <div class="lx-loupe-grid">
+        <div class="lx-loupe-stage" id="lx-loupe-stage">
+          <img src="assets/images/products/ao/ao-so-mi-tay-dai1.jpg" alt="Cận cảnh chất liệu Cotton">
+          <div class="lx-loupe-lens" id="lx-loupe-lens"></div>
+        </div>
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Detail Inspection</span>
+          <h2 class="lx-section-title">Kính lúp soi từng thớ vải</h2>
+          <p style="font-size:15px;color:var(--text-secondary);line-height:1.8;margin:16px 0 28px;max-width:440px;">
+            Di chuột lên bức ảnh bên cạnh để phóng đại 2.2x và quan sát rõ nét bề mặt sợi vải dệt mịn cùng đường may chuẩn xác của 123CLOTHES Atelier.
+          </p>
+          <a href="pages/products/ao-nam/chi-tiet-ao-nam2.html?id=aonam2" class="lx-cta-dark lx-magnetic">Xem sản phẩm này &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 25. CURTAIN SPLIT-DOOR REVEAL -->
+    <section class="lx-curtain-section lx-reveal">
+      <img class="lx-curtain-bg" src="assets/images/banners/still-life-spring-wardrobe-switch.jpg" alt="Curtain Reveal">
+      <div class="lx-curtain-door left"></div>
+      <div class="lx-curtain-door right"></div>
+      <div class="lx-curtain-center">
+        <span class="lx-eyebrow">The Grand Reveal</span>
+        <h2>Mở ra không gian thời trang tinh giản</h2>
+        <a href="pages/collections/he-2025.html" class="lx-cta-link lx-magnetic">Khám phá Hè 2025 &rarr;</a>
+      </div>
+    </section>
+
+    <!-- 26. 3D COVERFLOW CAROUSEL -->
+    <section class="lx-coverflow-section lx-reveal">
+      <div class="lx-coverflow-inner">
+        <span class="lx-eyebrow" style="color:var(--text-muted);">3D Spatial Gallery</span>
+        <h2 class="lx-section-title">Vòng xoay 3D Tuyển tập</h2>
+
+        <div class="lx-coverflow-stage">
+          <div class="lx-cf-item"><img src="assets/images/products/dam-vay/dam2(1).png" alt="Look A"><span>Đầm Tiểu Thư</span></div>
+          <div class="lx-cf-item"><img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Look B"><span>Sơ Mi Cotton</span></div>
+          <div class="lx-cf-item"><img src="assets/images/products/dam-vay/dam1(1).png" alt="Look C"><span>Đầm Hoa Vintage</span></div>
+          <div class="lx-cf-item"><img src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt="Look D"><span>Chân Váy Xếp Ly</span></div>
+          <div class="lx-cf-item"><img src="assets/images/products/phu-kien/tuixach1.webp" alt="Look E"><span>Túi Xách Da</span></div>
+        </div>
+
+        <div class="lx-cf-controls">
+          <button type="button" class="lx-cf-btn" id="lx-cf-prev" aria-label="Trước">&larr;</button>
+          <button type="button" class="lx-cf-btn" id="lx-cf-next" aria-label="Sau">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 27. INTERACTIVE WORD WALL -->
+    <section class="lx-wordwall-section lx-reveal">
+      <span class="lx-eyebrow" style="color:var(--text-muted);margin-bottom:28px;">Di chuột qua từng từ khóa</span>
+      <div class="lx-wordwall-inner">
+        <a href="pages/categories/dam-vay.html" class="lx-word-pill">SILK <img src="assets/images/products/dam-vay/dam1(1).png" alt=""></a>
+        <a href="pages/categories/ao-nam.html" class="lx-word-pill">TAILORED <img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt=""></a>
+        <a href="pages/categories/ao-nu.html" class="lx-word-pill">MINIMAL <img src="assets/images/products/ao/aokieunutayphong.jpg" alt=""></a>
+        <a href="pages/categories/chan-vay.html" class="lx-word-pill">TIMELESS <img src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt=""></a>
+        <a href="pages/categories/tui-xach.html" class="lx-word-pill">ATELIER <img src="assets/images/products/phu-kien/tuixach1.webp" alt=""></a>
+      </div>
+    </section>
+
+    <!-- 28. HTML5 CANVAS SILK CONSTELLATION -->
+    <section class="lx-canvas-section lx-reveal">
+      <canvas id="lx-silk-canvas"></canvas>
+      <div class="lx-canvas-content">
+        <span class="lx-eyebrow">Interactive Fabric Physics</span>
+        <h2>Chuyển động mềm mại như những sợi tơ</h2>
+        <p>Di chuyển con trỏ chuột trên màn hình để cảm nhận dòng chảy tương tác của mạng lưới sợi vải ánh kim.</p>
+      </div>
+    </section>
+
+    <!-- 29. INTERACTIVE MIX & MATCH STUDIO -->
+    <section class="lx-studio-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Atelier Styling Studio</span>
+          <h2 class="lx-section-title">Tự tay phối bộ trang phục</h2>
+        </div>
+        <span style="font-size:12px;color:var(--text-muted);">Chọn Áo &amp; Quần/Phụ kiện để đặt cả set</span>
+      </div>
+
+      <div class="lx-studio-grid">
+        <div class="lx-studio-slot">
+          <div class="lx-studio-img"><img id="lx-studio-top-img" src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Top"></div>
+          <div class="lx-studio-nav">
+            <button type="button" id="lx-top-prev" aria-label="Áo trước">&larr;</button>
+            <span id="lx-studio-top-name" style="font-size:12px;font-weight:500;"></span>
+            <button type="button" id="lx-top-next" aria-label="Áo sau">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="lx-studio-slot">
+          <div class="lx-studio-img"><img id="lx-studio-bot-img" src="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg" alt="Bottom"></div>
+          <div class="lx-studio-nav">
+            <button type="button" id="lx-bot-prev" aria-label="Quần trước">&larr;</button>
+            <span id="lx-studio-bot-name" style="font-size:12px;font-weight:500;"></span>
+            <button type="button" id="lx-bot-next" aria-label="Quần sau">&rarr;</button>
+          </div>
+        </div>
+
+        <div class="lx-studio-summary">
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Total Look</span>
+          <h3 style="font-family:var(--font-serif);font-size:26px;font-weight:500;margin:4px 0 12px;">Tổng giá trị Set đồ</h3>
+          <div id="lx-studio-total" style="font-size:24px;font-weight:700;color:var(--accent-burgundy);margin-bottom:20px;">596.000 VNĐ</div>
+          <p style="font-size:13px;color:var(--text-secondary);margin:0 0 24px;">Đã đạt đủ điều kiện Miễn phí vận chuyển toàn quốc.</p>
+          <button type="button" class="lx-btn-primary lx-magnetic" id="lx-studio-add-set">Thêm cả Set vào giỏ</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 30. SCRATCH-TO-REVEAL VIP VOUCHER -->
+    <section class="lx-scratch-section lx-reveal">
+      <span class="lx-eyebrow" style="color:var(--text-muted);">Exclusive Gift</span>
+      <h2 class="lx-section-title">Cào thẻ nhận đặc quyền thành viên</h2>
+      <div class="lx-scratch-card">
+        <div class="lx-scratch-code">ATELIER25</div>
+        <div class="lx-scratch-sub">Giảm 25% cho đơn hàng đầu tiên</div>
+        <canvas id="lx-scratch-canvas"></canvas>
+      </div>
+    </section>
+
+    <!-- 31. 3D EXPLODED HOLOGRAM LAYERS -->
+    <section class="lx-layers-section lx-reveal">
+      <div class="lx-layers-grid">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">3D Spatial Depth</span>
+          <h2 class="lx-section-title">Phân tầng không gian đa lớp</h2>
+          <p style="font-size:15px;color:var(--text-secondary);line-height:1.8;margin:16px 0 28px;max-width:420px;">
+            Di chuyển con trỏ chuột quanh khung hình bên cạnh để cảm nhận hiệu ứng tách lớp 3D theo độ sâu trường ảnh.
+          </p>
+          <a href="pages/categories/dam-vay.html" class="lx-cta-dark lx-magnetic">Khám phá Bộ Đầm &rarr;</a>
+        </div>
+
+        <div class="lx-layers-stage" id="lx-layers-stage">
+          <div class="lx-layer lx-layer-back"><img src="assets/images/banners/display_placeholder2.jpg" alt="Layer Back"></div>
+          <div class="lx-layer lx-layer-mid"><img src="assets/images/products/dam-vay/dam1(1).png" alt="Layer Mid"></div>
+          <div class="lx-layer lx-layer-front">
+            <span style="font-size:10px;text-transform:uppercase;letter-spacing:0.12em;color:var(--text-muted);">Signature Piece</span>
+            <h4 style="font-family:var(--font-serif);font-size:18px;margin:4px 0 6px;">Đầm Hoa Vintage</h4>
+            <strong style="color:var(--accent-burgundy);font-size:14px;">399.000 VNĐ</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 32. CLOTH WAVE MESH SIMULATION -->
+    <section class="lx-cloth-section lx-reveal">
+      <canvas id="lx-cloth-canvas"></canvas>
+      <div class="lx-cloth-caption">
+        <span class="lx-eyebrow">Kinetic Cloth Mesh</span>
+        <h2>Sóng vải uốn lượn theo từng chuyển động</h2>
+        <p style="color:#c8c2b8;font-size:15px;margin:0;">Di chuột qua bề mặt lưới để tạo nên những gợn sóng lụa theo thời gian thực.</p>
+      </div>
+    </section>
+
+    <!-- 33. KINETIC GRAVITY PHYSICS PILLS -->
+    <section class="lx-gravity-section lx-reveal">
+      <div class="lx-gravity-inner">
+        <div class="lx-section-head">
+          <div>
+            <span class="lx-eyebrow" style="color:var(--text-muted);">Interactive Physics</span>
+            <h2 class="lx-section-title">Trọng lực chất liệu 123CLOTHES</h2>
+          </div>
+          <span style="font-size:12px;color:var(--text-muted);">Nhấp vào khung bên dưới để tung các thẻ chất liệu!</span>
+        </div>
+
+        <div class="lx-gravity-stage" id="lx-gravity-stage">
+          <div class="lx-grav-pill">Cotton 100%</div>
+          <div class="lx-grav-pill alt">Quiet Luxury</div>
+          <div class="lx-grav-pill wine">Silk Touch</div>
+          <div class="lx-grav-pill">Slimfit Tailored</div>
+          <div class="lx-grav-pill alt">Linen Tự Nhiên</div>
+          <div class="lx-grav-pill">Atelier 2025</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 34. INTERACTIVE PIXEL-GRID MOSAIC REVEAL -->
+    <section class="lx-mosaic-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">3D Tile Matrix</span>
+          <h2 class="lx-section-title">Lướt chuột để vén màn Lookbook</h2>
+        </div>
+        <button type="button" class="lx-tab-btn" id="lx-mosaic-reset">Đóng lại ma trận</button>
+      </div>
+
+      <div class="lx-mosaic-box">
+        <img src="assets/images/banners/8429893.jpg" alt="Mosaic Lookbook">
+        <div class="lx-mosaic-grid" id="lx-mosaic-grid"></div>
+      </div>
+    </section>
+
+    <!-- 35. 360 DIAL TURNTABLE SHOWCASE -->
+    <section class="lx-dial-section lx-reveal">
+      <div class="lx-dial-grid">
+        <div class="lx-dial-wheel-wrap">
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Seasonal Turntable</span>
+          <h2 class="lx-section-title" style="text-align:center;">Vòng xoay 4 Mùa Phong Cách</h2>
+          <div style="position:relative;">
+            <div class="lx-dial-pointer"></div>
+            <div class="lx-dial-wheel" id="lx-dial-wheel">
+              <div class="lx-dial-center" id="lx-dial-center">01 · Xuân</div>
+            </div>
+          </div>
+          <div class="lx-dial-btns">
+            <button type="button" class="lx-dial-btn active" data-deg="0" data-img="assets/images/products/dam-vay/dam2(1).png">01 · Xuân</button>
+            <button type="button" class="lx-dial-btn" data-deg="90" data-img="assets/images/products/ao/aokieunutayphong.jpg">02 · Hạ</button>
+            <button type="button" class="lx-dial-btn" data-deg="180" data-img="assets/images/products/ao/ao-so-mi-tay-dai.png">03 · Thu</button>
+            <button type="button" class="lx-dial-btn" data-deg="270" data-img="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg">04 · Đông</button>
+          </div>
+        </div>
+
+        <div class="lx-dial-preview">
+          <img id="lx-dial-img" src="assets/images/products/dam-vay/dam2(1).png" alt="Seasonal Look">
+        </div>
+      </div>
+    </section>
+
+    <!-- 36. AWWWARDS CURSOR IMAGE TRAIL STAGE -->
+    <section class="lx-trail-stage lx-reveal" id="lx-trail-stage">
+      <div class="lx-trail-center">
+        <span class="lx-eyebrow">Interactive Runway Trail</span>
+        <h2>Di chuột nhanh để vẽ dải ảnh thời trang</h2>
+        <p style="color:#c8c2b8;font-size:15px;margin:0;">Mỗi chuyển động của con trỏ chuột sẽ lưu lại một khung hình Lookbook 123CLOTHES.</p>
+      </div>
+    </section>
+
+    <!-- 37. SVG LIQUID DISPLACEMENT IMAGE DISTORTION -->
+    <svg style="display:none;" aria-hidden="true">
+      <filter id="lx-liquid-filter">
+        <feTurbulence type="fractalNoise" baseFrequency="0.018 0.045" numOctaves="3" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="22" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+    <section class="lx-liquid-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">SVG Shader Filter</span>
+          <h2 class="lx-section-title">Hiệu ứng gợn sóng lụa lỏng</h2>
+        </div>
+        <span style="font-size:12px;color:var(--text-muted);">Di chuột vào ảnh để kích hoạt biến dạng lỏng</span>
+      </div>
+
+      <div class="lx-liquid-grid">
+        <a href="pages/products/dam-vay/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2" class="lx-liquid-card">
+          <img src="assets/images/products/dam-vay/dam2(1).png" alt="Liquid Silk 1">
+          <span class="lx-liquid-label">Đầm Tiểu Thư</span>
+        </a>
+        <a href="pages/products/ao-nu/chitiet-aonu2.html?id=chitiet-aonu2" class="lx-liquid-card">
+          <img src="assets/images/products/ao/aokieunutayphong.jpg" alt="Liquid Silk 2">
+          <span class="lx-liquid-label">Áo Kiểu Tay Phồng</span>
+        </a>
+        <a href="pages/products/chan-vay/chi-tiet-chan-vay1.html?id=chi-tiet-chan-vay1" class="lx-liquid-card">
+          <img src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt="Liquid Silk 3">
+          <span class="lx-liquid-label">Chân Váy Xếp Ly</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 38. LIQUID MORPHING BLOBS & SPLIT-TEXT -->
+    <section class="lx-blob-section lx-reveal">
+      <div class="lx-blob one"></div>
+      <div class="lx-blob two"></div>
+      <span class="lx-eyebrow" style="color:var(--text-muted);position:relative;z-index:2;">Organic Motion &amp; Kinetic Type</span>
+      <h2 class="lx-split-chars" id="lx-split-chars">Thanh lịch tự nhiên trong từng nhịp thở</h2>
+      <p style="position:relative;z-index:2;color:var(--text-secondary);max-width:520px;margin:0 auto;">
+        Sự hòa quyện giữa đường nét hữu cơ mềm mại và nghệ thuật sắp chữ hiện đại.
+      </p>
+    </section>
+
+    <!-- 39. KINETIC DOT-GRID WAVE DISTORTION CANVAS -->
+    <section class="lx-dotgrid-section lx-reveal">
+      <canvas id="lx-dotgrid-canvas"></canvas>
+      <div class="lx-canvas-content">
+        <span class="lx-eyebrow">Interactive Force Field</span>
+        <h2>Ma trận điểm gợn sóng từ trường</h2>
+        <p style="color:#c8c2b8;font-size:15px;margin:0;">Di chuyển chuột để tạo trường lực đẩy trên lưới 420 điểm ánh kim.</p>
+      </div>
+    </section>
+
+    <!-- 40. INTERACTIVE 3D DRAGGABLE CUBE GALLERY -->
+    <section class="lx-cube-section lx-reveal">
+      <span class="lx-eyebrow">3D Interactive Cube</span>
+      <h2 class="lx-section-title">Xoay khối lập phương Bộ sưu tập</h2>
+      <p style="color:#b8b2a8;font-size:14px;margin:10px 0 0;">Giữ chuột kéo tự do hoặc chọn góc xoay bên dưới</p>
+
+      <div class="lx-cube-scene" id="lx-cube-scene">
+        <div class="lx-cube" id="lx-cube">
+          <div class="lx-cube-face front"><img src="assets/images/products/dam-vay/dam1(1).png" alt="Front"><span>01 · Đầm Hoa</span></div>
+          <div class="lx-cube-face back"><img src="assets/images/products/ao/ao-so-mi-tay-dai.png" alt="Back"><span>02 · Sơ Mi Nam</span></div>
+          <div class="lx-cube-face right"><img src="assets/images/products/ao/aokieunutayphong.jpg" alt="Right"><span>03 · Áo Kiểu Nữ</span></div>
+          <div class="lx-cube-face left"><img src="assets/images/products/chan-vay/20240719_qhO8UWOulS.jpeg" alt="Left"><span>04 · Chân Váy</span></div>
+          <div class="lx-cube-face top"><img src="assets/images/products/phu-kien/tuixach1.webp" alt="Top"><span>05 · Túi Xách</span></div>
+          <div class="lx-cube-face bottom"><img src="assets/images/products/phu-kien/vida1.webp" alt="Bottom"><span>06 · Ví Da</span></div>
+        </div>
+      </div>
+
+      <div class="lx-cube-controls">
+        <button type="button" class="lx-cube-btn" data-rx="0" data-ry="0">Mặt trước</button>
+        <button type="button" class="lx-cube-btn" data-rx="0" data-ry="180">Mặt sau</button>
+        <button type="button" class="lx-cube-btn" data-rx="0" data-ry="-90">Phải</button>
+        <button type="button" class="lx-cube-btn" data-rx="0" data-ry="90">Trái</button>
+        <button type="button" class="lx-cube-btn" data-rx="-90" data-ry="0">Trên</button>
+        <button type="button" class="lx-cube-btn" data-rx="90" data-ry="0">Dưới</button>
+      </div>
+    </section>
+
+    <!-- 41. ELASTIC SILK STRING PHYSICS -->
+    <section class="lx-elastic-section lx-reveal">
+      <span class="lx-eyebrow" style="color:var(--text-muted);">Elastic Tension · Kéo nhẹ sợi chỉ lụa</span>
+      <div class="lx-elastic-box" id="lx-elastic-box">
+        <svg id="lx-elastic-svg" viewBox="0 0 1000 160" preserveAspectRatio="none">
+          <path id="lx-elastic-path" d="M 0 80 Q 500 80 1000 80" fill="none" stroke="#141414" stroke-width="1.8" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- 42. SVG SIGNATURE STROKE DRAWING -->
+    <section class="lx-signature-section lx-reveal" id="lx-signature-section">
+      <span class="lx-eyebrow" style="color:var(--text-muted);">Handcrafted Signature</span>
+      <svg class="lx-signature-svg" viewBox="0 0 520 110" aria-hidden="true">
+        <path class="lx-sig-path" d="M 28 78 C 42 25, 78 20, 74 74 C 70 96, 102 36, 128 54 C 148 68, 124 94, 152 72 C 174 54, 198 28, 212 76 C 228 24, 260 28, 256 76 C 276 48, 304 42, 314 72 C 330 34, 368 42, 360 76 C 382 48, 412 36, 426 72 C 446 46, 476 46, 496 68" />
+        <path class="lx-sig-path" d="M 110 94 Q 260 82 460 92" />
+      </svg>
+      <p style="font-size:13px;color:var(--text-muted);letter-spacing:0.12em;text-transform:uppercase;margin:0;">123CLOTHES Atelier — Ký tên trên từng thiết kế</p>
+    </section>
+
+    <!-- 43. HOLOGRAPHIC FOIL CARDS & TEXT SCRAMBLE -->
+    <section class="lx-holo-section lx-reveal">
+      <div class="lx-section-head">
+        <div>
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Holographic Edition</span>
+          <h2 class="lx-section-title">Thẻ ánh xà cừ &amp; Giải mã chữ</h2>
+        </div>
+        <span style="font-size:12px;color:var(--text-muted);">Di chuột để nghiêng thẻ holographic</span>
+      </div>
+
+      <div class="lx-holo-grid">
+        <a href="pages/products/dam-vay/chi-tiet-dam-vay2.html?id=chi-tiet-dam-vay2" class="lx-holo-card">
+          <img src="assets/images/products/dam-vay/dam2(1).png" alt="Holo 1">
+          <div class="lx-holo-info">
+            <span class="lx-eyebrow">Limited 01</span>
+            <h3 class="lx-scramble" data-text="DAM TIEU THU">DAM TIEU THU</h3>
+          </div>
+        </a>
+        <a href="pages/products/quan/quan-tay-side-tab-mau-den-nam.html?id=quan-tay-side-tab-mau-den-nam" class="lx-holo-card">
+          <img src="assets/images/products/quan/quan-tay-sidetab-gan-day-3-soc-form-slimfit-qt065-mau-den-truoc.jpg" alt="Holo 2">
+          <div class="lx-holo-info">
+            <span class="lx-eyebrow">Limited 02</span>
+            <h3 class="lx-scramble" data-text="SIDETAB SLIMFIT">SIDETAB SLIMFIT</h3>
+          </div>
+        </a>
+        <a href="pages/products/tui-xach/chi-tiet-sanpham1.html?id=chi-tiet-sanpham1" class="lx-holo-card">
+          <img src="assets/images/products/phu-kien/tuixach1.webp" alt="Holo 3">
+          <div class="lx-holo-info">
+            <span class="lx-eyebrow">Limited 03</span>
+            <h3 class="lx-scramble" data-text="ATELIER LEATHER">ATELIER LEATHER</h3>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- 44. GRAND FINALE SPOTLIGHT STAGE -->
+    <section class="lx-finale lx-reveal" id="lx-finale">
+      <div class="lx-finale-spotlight" id="lx-finale-spotlight"></div>
+      <div class="lx-finale-inner">
+        <span class="lx-eyebrow">123CLOTHES Flagship Experience</span>
+        <h2>Sẵn sàng định hình phong cách của riêng bạn?</h2>
+        <p>Khám phá trọn vẹn hơn 60 thiết kế mới nhất được tuyển chọn cho tủ đồ tinh giản và đẳng cấp.</p>
+        <a href="pages/categories/hang-moi-ve.html" class="lx-cta-link lx-magnetic">Bắt đầu mua sắm ngay &rarr;</a>
+      </div>
+    </section>
+
+    <!-- 21. CLIENT TESTIMONIALS (DARK SPOTLIGHT GLOW) -->
+    <section class="lx-testimonials lx-reveal">
+      <div class="lx-testimonials-inner">
+        <div class="lx-section-head">
+          <div>
+            <span class="lx-eyebrow">Client Voices</span>
+            <h2 class="lx-section-title">Cảm nhận từ khách hàng</h2>
+          </div>
+          <span style="font-size:12px;color:#9e9890;">4.9 / 5.0 · Đánh giá thực tế</span>
+        </div>
+
+        <div class="lx-quote-grid">
+          <div class="lx-quote-card">
+            <span class="lx-quote-mark">“</span>
+            <div>
+              <div class="lx-quote-stars">★★★★★</div>
+              <p class="lx-quote-text">“Chất vải áo sơ mi cực kỳ thoáng và ít nhăn, đường may gọn gàng không chê vào đâu được. Mặc đi làm cả ngày vẫn rất thoải mái.”</p>
+            </div>
+            <div>
+              <div class="lx-quote-author">Minh Khôi — Hà Nội</div>
+              <div class="lx-quote-item">Đã mua: Áo Sơ Mi Tay Dài Lịch Lãm</div>
+            </div>
+          </div>
+
+          <div class="lx-quote-card">
+            <span class="lx-quote-mark">“</span>
+            <div>
+              <div class="lx-quote-stars">★★★★★</div>
+              <p class="lx-quote-text">“Đầm lên phom rất tôn dáng, màu sắc bên ngoài còn sang hơn ảnh. Đóng gói chỉn chu và giao hàng chỉ trong 2 ngày.”</p>
+            </div>
+            <div>
+              <div class="lx-quote-author">Thảo Vy — TP. Hồ Chí Minh</div>
+              <div class="lx-quote-item">Đã mua: Đầm Hoa Vintage Dự Tiệc</div>
+            </div>
+          </div>
+
+          <div class="lx-quote-card">
+            <span class="lx-quote-mark">“</span>
+            <div>
+              <div class="lx-quote-stars">★★★★★</div>
+              <p class="lx-quote-text">“Mình đổi size quần rất nhanh chóng, nhân viên hỗ trợ nhiệt tình. Chắc chắn sẽ tiếp tục ủng hộ các bộ sưu tập mới của shop.”</p>
+            </div>
+            <div>
+              <div class="lx-quote-author">Hoàng Nam — Đà Nẵng</div>
+              <div class="lx-quote-item">Đã mua: Quần Tây Sidetab QT065</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 22. STICKY CONCIERGE FAQ ACCORDION -->
+    <section class="lx-faq-section lx-reveal">
+      <div class="lx-faq-layout">
+        <div class="lx-faq-sticky">
+          <span class="lx-eyebrow" style="color:var(--text-muted);">Atelier Concierge</span>
+          <h2 class="lx-section-title">Câu hỏi thường gặp</h2>
+          <p>Mọi thông tin về chọn size, giao hàng, kiểm tra và đổi trả sản phẩm được giải đáp rõ ràng trước khi bạn đặt mua.</p>
+          <a href="pages/info/cau-hoi-thuong-gap.html" class="lx-cta-dark lx-magnetic">Xem tất cả giải đáp &rarr;</a>
+        </div>
+
+        <div>
+          <div class="lx-faq-item open">
+            <button type="button" class="lx-faq-q">
+              <span>Làm sao để chọn đúng size quần áo tại 123CLOTHES?</span>
+              <span class="lx-faq-icon">+</span>
+            </button>
+            <div class="lx-faq-a">
+              Bạn có thể tham khảo bảng thông số chiều cao, cân nặng chi tiết trong trang <a href="pages/info/huong-dan-chon-size.html" style="text-decoration:underline;">Hướng dẫn chọn size</a> hoặc nhắn trực tiếp cho đội ngũ tư vấn qua hotline 0123.456.789 để được gợi ý phom dáng chuẩn nhất.
+            </div>
+          </div>
+
+          <div class="lx-faq-item">
+            <button type="button" class="lx-faq-q">
+              <span>Chính sách miễn phí vận chuyển áp dụng như thế nào?</span>
+              <span class="lx-faq-icon">+</span>
+            </button>
+            <div class="lx-faq-a">
+              Mọi đơn hàng có giá trị từ 200.000 VNĐ trở lên đều được miễn phí vận chuyển toàn quốc. Bạn có thể theo dõi thanh tiến trình Freeship ngay bên trong Giỏ hàng.
+            </div>
+          </div>
+
+          <div class="lx-faq-item">
+            <button type="button" class="lx-faq-q">
+              <span>Tôi có được kiểm tra hàng và đổi size nếu không vừa không?</span>
+              <span class="lx-faq-icon">+</span>
+            </button>
+            <div class="lx-faq-a">
+              Có. 123CLOTHES hỗ trợ kiểm tra hàng trước khi thanh toán và đổi size linh hoạt trong vòng 15 ngày kể từ khi nhận hàng nếu sản phẩm còn nguyên tem mác.
+            </div>
+          </div>
+
+          <div class="lx-faq-item">
+            <button type="button" class="lx-faq-q">
+              <span>Thời gian giao hàng dự kiến mất bao lâu?</span>
+              <span class="lx-faq-icon">+</span>
+            </button>
+            <div class="lx-faq-a">
+              Khu vực nội thành Hà Nội nhận hàng trong 1–2 ngày làm việc; các tỉnh thành khác trên toàn quốc từ 2–4 ngày làm việc.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/products-data.js"></script>
+  <script src="assets/js/layout.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 
 </html>
